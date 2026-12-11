@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Taller Layouts</string>
+    <string name="titulo_botonera">Taller práctico: Layouts</string>
+    <string name="titulo_ejercicio1">Ejercicio 1: LinearLayout</string>
+    <string name="btn_ejercicio1">Ejercicio 1 · LinearLayout</string>
+    <string name="btn_ejercicio2">Ejercicio 2 · RelativeLayout</string>
+    <string name="btn_ejercicio3">Ejercicio 3 · ConstraintLayout</string>
+    <string name="btn_ejercicio4">Ejercicio 4 · FrameLayout</string>
+    <string name="btn_ejercicio5">Ejercicio 5 · GridLayout</string>
+    <string name="proximamente">Este ejercicio aún no está implementado</string>
+
+    <!-- Ejercicio 1 -->
+    <string name="foto_perfil">Foto de perfil</string>
+    <string name="nombre">Alex Serrano</string>
+    <string name="carrera">Estudiante de Computación · UTPL</string>
+    <string name="seguir">Seguir</string>
+    <string name="mensaje">Mensaje</string>
+    <string name="compartir">Compartir</string>
+    <string name="biografia">Estudiante de Computación en la UTPL, apasionado por el desarrollo de aplicaciones móviles con Android Studio y Kotlin. Me gusta aprender a diseñar interfaces limpias, ordenadas y adaptables a cualquier tamaño de pantalla. En mis ratos libres practico programación, leo sobre tecnología y comparto lo que aprendo con mis compañeros de clase.</string>
+</resources>
