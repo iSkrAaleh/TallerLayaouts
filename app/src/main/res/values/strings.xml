@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">Clasesita2Android</string>
+    <string name="android_app_title">ANDROID APP</string>
+    <string name="bienvenido_utpl">Bienvenido UTPL</string>
+    <string name="btn_manager_ventana">Manager Ventana (Home)</string>
+    <string name="btn_button2">Ventana Perfil</string>
+    <string name="btn_button3">Ventana Ajustes</string>
+    <string name="btn_regresar">Regresar</string>
+    <string name="home_title">Ventana Home</string>
+    <string name="profile_title">Ventana Perfil</string>
+    <string name="settings_title">Ventana Ajustes</string>
+    <string name="saludar2_msg">¡Hola desde saludar2!</string>
+    <string name="icon_desc">Icono</string>
+    <string name="ico_text">ICO</string>
+
+    <!-- Taller de Layouts: Ejercicio 1 (LinearLayout) -->
+    <string name="btn_ejercicio1">Ejercicio 1 · LinearLayout</string>
+    <string name="foto_perfil">Foto de perfil</string>
+    <string name="nombre">Alex Serrano</string>
+    <string name="carrera">Estudiante de Computación · UTPL</string>
+    <string name="seguir">Seguir</string>
+    <string name="mensaje">Mensaje</string>
+    <string name="compartir">Compartir</string>
+    <string name="biografia">Estudiante de Computación en la UTPL, apasionado por el desarrollo de aplicaciones móviles con Android Studio y Kotlin. Me gusta aprender a diseñar interfaces limpias, ordenadas y adaptables a cualquier tamaño de pantalla. En mis ratos libres practico programación, leo sobre tecnología y comparto lo que aprendo con mis compañeros de clase.</string>
+
+    <!-- Taller de Layouts: Ejercicio 2 (RelativeLayout) -->
+    <string name="btn_ejercicio2">Ejercicio 2 · RelativeLayout</string>
+    <string name="ej2_imagen_desc">Imagen de la noticia</string>
+    <string name="ej2_titulo">Título de la noticia</string>
+    <string name="ej2_fecha">11 de diciembre de 2026</string>
+    <string name="ej2_autor">Por: Alex Serrano</string>
+    <string name="ej2_leer_mas">Leer más</string>
+
+    <!-- Taller de Layouts: Ejercicio 3 (ConstraintLayout) -->
+    <string name="btn_ejercicio3">Ejercicio 3 · ConstraintLayout</string>
+    <string name="ej3_titulo">Iniciar sesión</string>
+    <string name="ej3_correo">Correo electrónico</string>
+    <string name="ej3_clave">Contraseña</string>
+    <string name="ej3_recordarme">Recordarme</string>
+    <string name="ej3_ingresar">Ingresar</string>
+    <string name="ej3_cancelar">Cancelar</string>
+    <string name="ej3_registro">¿No tienes cuenta? Regístrate</string>
+    <string name="ej3_campos_vacios">Completa el correo y la contraseña</string>
+    <string name="ej3_bienvenido">Bienvenido, %1$s</string>
+    <string name="ej3_recordado"> (te recordaremos)</string>
+
+    <!-- Taller de Layouts: Ejercicio 4 (FrameLayout) -->
+    <string name="btn_ejercicio4">Ejercicio 4 · FrameLayout</string>
+    <string name="ej4_icono_desc">Ícono de mensajes</string>
+    <string name="ej4_contador">3</string>
+    <string name="ej4_subt_insignia">Insignia abajo a la derecha</string>
+    <string name="ej4_subt_invertido">Orden invertido: la imagen tapa la insignia</string>
+    <string name="ej4_subt_banner">Banner: imagen de fondo con texto centrado</string>
+    <string name="ej4_banner_desc">Imagen de fondo del banner</string>
+    <string name="ej4_banner_texto">Bienvenido UTPL</string>
+
+    <!-- Taller de Layouts: Ejercicio 5 (GridLayout) -->
+    <string name="btn_ejercicio5">Ejercicio 5 · GridLayout</string>
+    <string name="ej5_cero">0</string>
+</resources>
